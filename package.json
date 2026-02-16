@@ -1,0 +1,25 @@
+{
+  "name": "hosting",
+  "version": "1.0.0",
+  "description": "This project contains the PostgreSQL schema for a web hosting platform.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sammyharrison58/hosting.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sammyharrison58/hosting/issues"
+  },
+  "homepage": "https://github.com/sammyharrison58/hosting#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "pg": "^8.18.0",
+    "sqlite3": "^5.1.7"
+  }
+}
